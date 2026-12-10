@@ -191,6 +191,7 @@
 | [0049-group-anagrams](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0057-insert-interval) |
+| [0078-subsets](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0136-single-number) |
 | [0179-largest-number](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0179-largest-number) |
@@ -231,6 +232,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0231-power-of-two) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/2220-minimum-bit-flips-to-convert-number) |
@@ -292,4 +294,8 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
