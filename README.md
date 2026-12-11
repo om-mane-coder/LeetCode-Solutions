@@ -189,6 +189,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0035-search-insert-position) |
 | [0045-jump-game-ii](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0045-jump-game-ii) |
+| [0046-permutations](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0057-insert-interval) |
@@ -300,6 +301,7 @@
 ## Backtracking
 |  |
 | ------- |
+| [0046-permutations](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0078-subsets) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Combinatorics
