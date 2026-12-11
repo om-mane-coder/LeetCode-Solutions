@@ -58,6 +58,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0208-implement-trie-prefix-tree](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0208-implement-trie-prefix-tree) |
 | [0242-valid-anagram](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0242-valid-anagram) |
+| [1636-sort-array-by-increasing-frequency](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/1636-sort-array-by-increasing-frequency) |
 ## Stack
 |  |
 | ------- |
@@ -86,6 +87,7 @@
 | [0179-largest-number](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0242-valid-anagram](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0242-valid-anagram) |
+| [1636-sort-array-by-increasing-frequency](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 ## Merge Sort
 |  |
@@ -206,6 +208,7 @@
 | [0994-rotting-oranges](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0994-rotting-oranges) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1046-last-stone-weight](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/1046-last-stone-weight) |
+| [1636-sort-array-by-increasing-frequency](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/2558-take-gifts-from-the-richest-pile) |
