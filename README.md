@@ -59,6 +59,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0208-implement-trie-prefix-tree](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0208-implement-trie-prefix-tree) |
 | [0242-valid-anagram](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0242-valid-anagram) |
+| [0720-longest-word-in-dictionary](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0720-longest-word-in-dictionary) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1748-sum-of-unique-elements](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/1748-sum-of-unique-elements) |
 ## Stack
@@ -89,6 +90,7 @@
 | [0179-largest-number](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0242-valid-anagram](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0242-valid-anagram) |
+| [0720-longest-word-in-dictionary](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0720-longest-word-in-dictionary) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 ## Merge Sort
@@ -156,6 +158,7 @@
 | [0208-implement-trie-prefix-tree](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0208-implement-trie-prefix-tree) |
 | [0242-valid-anagram](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [0680-valid-palindrome-ii](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0680-valid-palindrome-ii) |
+| [0720-longest-word-in-dictionary](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0720-longest-word-in-dictionary) |
 | [1903-largest-odd-number-in-string](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/1903-largest-odd-number-in-string) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 ## Design
@@ -169,6 +172,7 @@
 |  |
 | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0208-implement-trie-prefix-tree) |
+| [0720-longest-word-in-dictionary](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0720-longest-word-in-dictionary) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -207,6 +211,7 @@
 | [0240-search-a-2d-matrix-ii](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0322-coin-change](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0322-coin-change) |
 | [0704-binary-search](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0704-binary-search) |
+| [0720-longest-word-in-dictionary](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0720-longest-word-in-dictionary) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0994-rotting-oranges](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0994-rotting-oranges) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
