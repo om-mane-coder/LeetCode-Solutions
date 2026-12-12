@@ -92,6 +92,7 @@
 | [0242-valid-anagram](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [0720-longest-word-in-dictionary](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0720-longest-word-in-dictionary) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/1636-sort-array-by-increasing-frequency) |
+| [1859-sorting-the-sentence](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/1859-sorting-the-sentence) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 ## Merge Sort
 |  |
@@ -159,6 +160,7 @@
 | [0242-valid-anagram](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [0680-valid-palindrome-ii](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0680-valid-palindrome-ii) |
 | [0720-longest-word-in-dictionary](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0720-longest-word-in-dictionary) |
+| [1859-sorting-the-sentence](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/1859-sorting-the-sentence) |
 | [1903-largest-odd-number-in-string](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/1903-largest-odd-number-in-string) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 ## Design
@@ -331,4 +333,8 @@
 |  |
 | ------- |
 | [1748-sum-of-unique-elements](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/1748-sum-of-unique-elements) |
+## Bubble Sort
+|  |
+| ------- |
+| [1859-sorting-the-sentence](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/1859-sorting-the-sentence) |
 <!---LeetCode Topics End-->
