@@ -12,36 +12,16 @@
 class Solution {
 public:
     TreeNode* insertIntoBST(TreeNode* root, int val) {
-
-        if(root == nullptr)
+        if(root == NULL)
           return new TreeNode(val);
 
-          TreeNode* curr = root;
+        if(val< root->val)
+          root->left = insertIntoBST(root->left, val);
 
-          while(curr) {
-            if(val < curr->val) {
-                if(curr->left)
-                curr = curr->left;
-            
-            else
-            {
-                curr->left = new TreeNode(val);
-                break;
-            }
-          } else
-          {
-
-            if(curr->right)
-             curr = curr->right;
-             else
-             {
-                curr->right = new TreeNode(val);
-                break;
-             }
-          }
-        
-    }
-
-    return root;
+        else
+        root->right = insertIntoBST(root->right, val);
+        return root;
     }
 };
+        
+    
