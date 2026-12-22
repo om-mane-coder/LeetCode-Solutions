@@ -218,6 +218,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0322-coin-change](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0704-binary-search](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0704-binary-search) |
 | [0720-longest-word-in-dictionary](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0720-longest-word-in-dictionary) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -244,6 +245,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0416-partition-equal-subset-sum) |
 ## Greedy
 |  |
 | ------- |
@@ -314,6 +316,7 @@
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0416-partition-equal-subset-sum) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -345,4 +348,8 @@
 |  |
 | ------- |
 | [1859-sorting-the-sentence](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/1859-sorting-the-sentence) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
