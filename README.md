@@ -165,6 +165,7 @@
 | [0242-valid-anagram](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [0680-valid-palindrome-ii](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0680-valid-palindrome-ii) |
 | [0720-longest-word-in-dictionary](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0720-longest-word-in-dictionary) |
+| [1143-longest-common-subsequence](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/1143-longest-common-subsequence) |
 | [1859-sorting-the-sentence](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/1859-sorting-the-sentence) |
 | [1903-largest-odd-number-in-string](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/1903-largest-odd-number-in-string) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
@@ -248,6 +249,7 @@
 | [0198-house-robber](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0416-partition-equal-subset-sum) |
+| [1143-longest-common-subsequence](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/1143-longest-common-subsequence) |
 ## Greedy
 |  |
 | ------- |
@@ -354,4 +356,8 @@
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/0416-partition-equal-subset-sum) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/om-mane-coder/LeetCode-Solutions/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
